@@ -1,0 +1,8 @@
+SUPERSTORE SALES SUMMARY
+
+Total Orders: 500
+Total Sales: $1,262,694.75
+Total Profit: $197,376.01
+Top Region: West
+Top Category: Office Supplies
+Best Month: 2022-10
